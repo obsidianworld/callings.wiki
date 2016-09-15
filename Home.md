@@ -1,7 +1,17 @@
 Welcome to the callings wiki!
 
+**Talents**
+
+All talents have 6 components: Situation, Story, Effect, and 3 Bonuses. Situation determines when this talent can be used; story describes what happens in the story when this talent is used; effect determines what mechanical bonus you get; while the 3 bonuses can be purchased when you gain levels, each of which gives you a different kind of extra effect.
+
 * Crime, of
   * Secrets - gains reveals on an NPC
+    * Situation: _when you read a NPC with small talk_
+    * Story: _you can make them reveal information they rather keep hidden_
+    * Effect: _spend 1 raise to gain 1 reveal_
+    * Bonus: _treat score of 5 as raises_
+    * Bonus: _take +1 position if target is scared or anxious_
+    * Bonus: _spend 1 raise to use read again next round even if you rolled a cost_
   * Informant - find information using underworld contacts
   * Backstab - deal extra damage and get out 
   * Sneak - hide in plain sight
@@ -12,7 +22,7 @@ Welcome to the callings wiki!
   * Banish - destroys a summoned entity
 * Glory, of
   * Maul - disable a single foe
-  * Cleave - damage multiple foes
+  * Cleave - fight multiple foes
   * Thirst - rejuvenate by defeating foes
   * Intimidate - scare foes into submission
 * Grace, of
