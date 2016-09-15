@@ -35,7 +35,7 @@ All talents have 6 components: Situation, Story, Effect, and 3 Bonuses. Situatio
   * Flush - force a foe from its location
   * Rally - heal grit in the midst of combat
   * Oath - demand a person fulfil their oath
-* **Hunt, of the **
+* **Hunt, of the**
   * Track - track prey and find out where they are
   * Sense - detect ambushes before they happen
   * Precise - land normally impossible shots
