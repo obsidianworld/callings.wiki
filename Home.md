@@ -4,16 +4,19 @@ Welcome to the callings wiki!
 
 All talents have 6 components: Situation, Story, Effect, and 3 Bonuses. Situation determines when this talent can be used; story describes what happens in the story when this talent is used; effect determines what mechanical bonus you get; while the 3 bonuses can be purchased when you gain levels, each of which gives you a different kind of extra effect.
 
-* **Crime, of**
-  * Secrets - gains reveals on an NPC
-    * Situation: _when you read a NPC with small talk_
-    * Story: _you can make them reveal information they rather keep hidden_
-    * Effect: _spend 1 raise to gain 1 reveal_
-    * Bonus: _treat score of 5 as raises_
-    * Bonus: _take +1 position if target is scared or anxious_
-    * Bonus: _spend 1 raise to use read again next round even if you rolled a cost_
-  * Informant - find information using underworld contacts
-  * Backstab - deal extra damage and get out 
+## Call of Crime
+
+**Talents** 
+
+* `Secrets` - When you try to gain a reveal from an informant that has dirt on another NPC, take +1 position in your rolls.
+  - (Upgrade) Take +2 position in your rolls
+  - (Upgrade) Count dice rolls of 5 as raises
+
+* `Blackmail` - When you blackmail an NPC with a reveal, take +1 position in your rolls.
+  - (Upgrade) Take +2 position in your rolls
+  - (Upgrade) Count dice rolls of 5 as raises
+
+  * Backstab - wwhen you take a foe by surprise in combat and score a hit, every raise adds +2 to your damage instead of +1, and if you did not roll any costs you can 
   * Sneak - hide in plain sight
 * **Gloom, of the**
   * Repel - repels and returns targetted spells
