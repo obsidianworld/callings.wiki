@@ -2,8 +2,6 @@ Welcome to the callings wiki!
 
 **Talents**
 
-All talents have 6 components: Situation, Story, Effect, and 3 Bonuses. Situation determines when this talent can be used; story describes what happens in the story when this talent is used; effect determines what mechanical bonus you get; while the 3 bonuses can be purchased when you gain levels, each of which gives you a different kind of extra effect.
-
 ## Call of Crime
 
 **Talents** 
@@ -16,59 +14,84 @@ All talents have 6 components: Situation, Story, Effect, and 3 Bonuses. Situatio
   - (Upgrade) Take +2 position in your rolls
   - (Upgrade) Count dice rolls of 5 as raises
 
-  * Backstab - wwhen you take a foe by surprise in combat and score a hit, every raise adds +2 to your damage instead of +1, and if you did not roll any costs you can 
-  * Sneak - hide in plain sight
-* **Gloom, of the**
-  * Repel - repels and returns targetted spells
-  * Silence - prevents spells from being cast
-  * Manifest - turns an ethereal being corporeal
-  * Banish - destroys a summoned entity
-* **Glory, of**
-  * Maul - disable a single foe
-  * Cleave - fight multiple foes
-  * Thirst - rejuvenate by defeating foes
-  * Intimidate - scare foes into submission
-* **Grace, of**
+* `Backstab` - 
+
+
+* `Sneak` - hide in plain sight
+
+## Call of Diplomacy
+
   * Pacify - calm emotions
   * Mediate - mediate negotiations
   * Socialise - get normally hostile people to talk
   * Consort - charm a person or gain their trust
-* **Honour, of**
+
+## Call of the Gloom
+
+  * Repel - repels and returns targetted spells
+  * Silence - prevents spells from being cast
+  * Manifest - turns an ethereal being corporeal
+  * Banish - destroys a summoned entity
+
+
+## Call of Glory
+
+  * Maul - disable a single foe
+  * Cleave - fight multiple foes
+  * Thirst - rejuvenate by defeating foes
+  * Intimidate - scare foes into submission
+
+## Call of Honour
+
   * Defend - protect an ally
   * Flush - force a foe from its location
   * Rally - heal grit in the midst of combat
   * Oath - demand a person fulfil their oath
-* **Hunt, of the**
+
+## Call of the Hunt
+
   * Track - track prey and find out where they are
   * Sense - detect ambushes before they happen
   * Precise - land normally impossible shots
   * Volley - shower enemies with shots
-* **Lore, of**
+
+## Call of Lore
+
   * Bedazzle - charm a crowd through performance
   * Mimic - impersonate another person
   * Grapple - unarmed combat
   * Acrobatics - perform stuns or dodge attacks
-* **Medicine, of**
+
+## Call of Medicine
+
   * Boost - fortify a physical attribute
   * Heal - heal wounds or ailments
   * Brew - make bombs or potions
   * Scavenge - improvise supplies 
-* **Omens, of**
+
+## Call of Omens
+
   * Scry - read fortune of a person
   * Luck - alters the luck of a person
   * Read - read a person's thoughts
   * Move - telekinetically move something
-* **Politics, of**
+
+## Call of Politics
+
   * Authority - pull authority on city officials
   * Compel - command a person to submit
   * Conspire - detect conspiracies or deception
   * Privilege - leverage status to gain entry
-* **Spirits, of the**
+
+## Call of the Spirits
+
   * Primal - summon a primal spirit
   * Beast - manifest a beastial trait
   * Commune - talk to ghosts
   * Command - compel animals to heed your command
-* **Sorcery, of**
+
+## Call of Sorcery
+
   * Curse - place a malediction on a foe
   * Boil - cause a person's blood to boil
   * Gate - teleport to a new location
