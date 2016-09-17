@@ -1,21 +1,27 @@
 Welcome to the callings wiki!
 
+**Common Actions**
+
+* `Small Talk` (Social) - you make small talk with a person to gain rapport with them. On a hit, you gain some useful information. On a cost, they are now suspicious of your motives.
+
 **Talents**
 
 ## Call of Crime
 
 **Talents** 
 
-* `Secrets` - When you try to gain a reveal from an informant that has dirt on another NPC, take +1 position in your rolls.
+* `Whispers in the alleys` - When you **small talk** an informant who has dirt on another NPC, take +1 position in your roll.
+  - (Passive) You always know who to approach to dig dirt on an NPC
   - (Upgrade) Take +2 position in your rolls
   - (Upgrade) Count dice rolls of 5 as raises
 
-* `Blackmail` - When you blackmail an NPC with a reveal, take +1 position in your rolls.
+* `Out in the open` - When you **blackmail** an NPC whom you have leverage on, take +1 position in your roll.
+  - (Passive) You always know an NPC's rivals who can provide said leverage
   - (Upgrade) Take +2 position in your rolls
   - (Upgrade) Count dice rolls of 5 as raises
 
-* `Backstab` - 
-
+* `Backstab` - When you **strike to harm** an NPC who is unaware of your presence, take +1 position in your roll.
+  - (Passive) 
 
 * `Sneak` - hide in plain sight
 
