@@ -6,7 +6,11 @@ Welcome to the callings wiki!
 
 **Talents** 
 
-1. `When you attempt to move unseen through the cover of shadows`, Spend raise to hide from 1 foe per raise (Upgrade) Free 1 raise
+| Name | Ruling | Upgrade |
+|-|-|-|
+| **Shadow Walk** | _When you attempt to move unseen through the cover of shadows towards a foe_, dice scores of 5s count as raises | You get 1 free raise |
+
+
 2. `When you attack a foe unsuspecting of your presence`, +1 Situation (Upgrade) +2 Situation
 3. `When you engage your informants for information`, 5+ count as raises (Upgrade) 4+ count as raises
 4. `When you outsmart a foe with your actions or make them look foolish`, heal 1 grit (Upgrade) Heal 2 grit
