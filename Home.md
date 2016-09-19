@@ -7,7 +7,7 @@ Welcome to the callings wiki!
 **Talents** 
 
 | Name | Ruling | Upgrade |
-|-|-|-|
+|--|--|--|
 | **Shadow Walk** | _When you attempt to move unseen through the cover of shadows towards a foe_, dice scores of 5s count as raises | You get 1 free raise |
 
 
